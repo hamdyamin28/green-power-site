@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="it" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Azienda Green Power</title>
+  <link rel="stylesheet" href="css/all.min.css" />
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/about.css" />
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand w-50" href="indexit.html">
+        <img src="images/logoGp.png" alt="Logo Green Power" />
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main" aria-controls="main"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="main">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item mx-lg-2">
+            <a class="nav-link fw-bold active" href="indexit.html">Home</a>
+          </li>
+          <li class="nav-item mx-lg-2">
+            <a class="nav-link fw-bold" href="productsit.html">Prodotti</a>
+          </li>
+          <li class="nav-item mx-lg-2">
+            <a class="nav-link fw-bold" href="aboutit.html">Chi siamo</a>
+          </li>
+          <li class="nav-item mx-lg-2 dropdown">
+            <a class="nav-link fw-bold dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">Lingua</a>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-item fw-bold" href="aboutar.html">Arabo</a>
+              </li>
+              <li>
+                <a class="dropdown-item fw-bold" href="about.html">Inglese</a>
+              </li>
+              <li>
+                <a class="dropdown-item fw-bold" href="aboutit.html">Italiano</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!--end Navbar-->
+  <!--start header-->
+  <div class="padd">
+    <section>
+      <div class="container-fluid">
+        <div class="hero">
+          <div class="hero-text">
+            <h1>Green Power</h1>
+            <p>La scelta migliore per te</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <!--end header-->
+  <!-- Inizio sezione contenuto -->
+  <section id="contentt">
+    <div class="container w-75">
+      <div>
+        <div class="mediaa row justify-content-between mb-lg-5">
+          <div class="col-lg-5 mt-lg-1 image-container">
+            <img src="images/aboutcompany.png" class="w-100 h-80 img-fluid rounded-4"
+              alt="Immagine dell'esportazione di verdure e frutta in tutto il mondo" />
+          </div>
+          <div class="item2 col-lg-6 d-flex align-items-center">
+            <div>
+              <h2 class="item1 fs-1 mt-lg-5 serv">
+                Informazioni sull'azienda:
+              </h2>
+              <h4 class="fw-lighter">
+                Noi di Green Power siamo impegnati a fornire i migliori
+                prodotti agricoli freschi e accuratamente selezionati per
+                soddisfare le esigenze dei nostri clienti in tutto il mondo.
+              </h4>
+              <h4>
+                Siamo orgogliosi di offrire prodotti di alta qualità,
+                coltivati e raccolti dai nostri esperti nelle migliori terre
+                agricole d'Egitto.
+              </h4>
+            </div>
+          </div>
+        </div>
+        <div class="row justify-content-between mb-lg-5">
+          <div class="col-lg-6 d-flex align-items-center">
+            <div class="item4 pt-lg-5 mt-lg-5">
+              <h2 class="item3 fs-1 mt-lg-5 serv">La nostra visione:</h2>
+              <h4>
+                Puntiamo a essere la prima scelta nell'esportazione di verdure
+                e agrumi nel mondo.
+              </h4>
+              <h4 class="mtt">
+                Offrendo prodotti che superano le aspettative dei nostri
+                clienti in termini di qualità e sapore.
+              </h4>
+            </div>
+          </div>
+          <div class="image-container col-lg-5">
+            <img src="images/vision.png" class="w-100 h-100 img-fluid rounded-4" alt="" />
+          </div>
+        </div>
+
+        <h2 class="item5 text-center mt-lg-5 mb-lg-4">
+          Perché scegliere noi:
+        </h2>
+        <div class="item6">
+          <h4 class="text-center">
+            I nostri prodotti di alta qualità sono coltivati nelle migliori
+            terre agricole d'Egitto.
+          </h4>
+          <h4 class="text-center">
+            Rispettiamo i più alti standard di qualità e sicurezza alimentare.
+          </h4>
+          <h4 class="text-center">
+            Abbiamo una lunga esperienza nel settore dell'esportazione
+            agricola.
+          </h4>
+          <h4 class="text-center">
+            Servizio clienti eccellente e supporto continuo.
+          </h4>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Fine sezione contenuto -->
+  <!--start contact with us section-->
+  <section class="py-5">
+    <h2 class="text-center">Contattaci</h2>
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="contact-form">
+            <form action="send_email.php" method="POST">
+              <div class="mb-3">
+                <label for="name" class="form-label">
+                  <i class="fa-solid fa-user"></i> Nome
+                </label>
+                <input type="text" class="form-control" id="name" name="name" placeholder="Inserisci il tuo nome"
+                  required />
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">
+                  <i class="fa-solid fa-envelope"></i> Email
+                </label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="esempio@mail.com"
+                  required />
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">
+                  <i class="fa-solid fa-message"></i> Il tuo messaggio
+                </label>
+                <textarea class="form-control" id="message" name="message" rows="4"
+                  placeholder="Scrivi il tuo messaggio qui" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary w-100">
+                <i class="fa-solid fa-paper-plane"></i> Invia
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="contact-details">
+            <h5 class="mb-4">
+              <i class="fa-solid fa-address-card"></i> Informazioni di contatto
+            </h5>
+            <div class="contact-info">
+              <p><i class="fa-solid fa-phone"></i>01103009403</p>
+              <p><i class="fa-solid fa-envelope"></i> Contact@greenpower-eg.com</p>
+              <p>
+                <i class="fa-solid fa-location-dot"></i> Dawar Road, Kafr El-Dawar, Governatorato di Beheira, Egitto
+              </p>
+            </div>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6834.714163058293!2d30.0829457!3d31.0719929!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f5e1005434e44f%3A0xc4587a36ae51985d!2zR3JlZW4gcG93ZXIg4piY77iP4piY77iP!5e0!3m2!1sar!2seg!4v1754359429077!5m2!1sar!2seg"
+              width="100%" height="250" allowfullscreen="" style="border: 0; border-radius: 10px; margin-top: 20px"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!--end contact with us section-->
+  <!-- start footer -->
+  <section class="footer-modern container-fluid">
+    <footer class="container">
+      <div class="row text-center text-lg-start align-items-center">
+        <div class="col-lg-3 mb-4 mb-lg-0">
+          <img src="/images/logoGp.png" class="footer-logo" alt="Logo" />
+        </div>
+        <div class="col-lg-3 mb-4 mb-lg-0">
+          <h5>Link Utili</h5>
+          <p><a href="indexit.html#servicee">I nostri servizi</a></p>
+          <p><a href="productsit.html">Prodotti</a></p>
+          <p><a href="aboutit.html">Perché noi</a></p>
+          <p><a href="aboutit.html#fcontact">Contattaci</a></p>
+        </div>
+        <div class="col-lg-3 mb-4 mb-lg-0">
+          <h5>Informazioni di Contatto</h5>
+          <p>
+            <i class="fa-solid fa-location-dot me-2 text-primary"></i>
+            <a target="_blank" href="https://maps.app.goo.gl/emNY1JbSZJqqjUKy9">Posizione</a>
+          </p>
+          <p>
+            <i class="fa-solid fa-phone me-2 text-success"></i>
+            <a target="_blank" href="tel:+201103009403">+201103009403</a>
+          </p>
+          <p>
+            <i class="fa-solid fa-envelope me-2 text-danger"></i>
+            <a target="_blank" href="mailto:contact@greenpower-eg.com">E-mail</a>
+          </p>
+        </div>
+        <div class="col-lg-3 mb-4 mb-lg-0">
+          <h5>Social Media</h5>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61576598957713" target="_blank"><i
+                class="fa-brands fa-square-facebook"></i></a>
+            <a href="https://wa.me/201103009403" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/greenpower02025?igsh=MTZrczRxcDAyaTdyeg==" target="_blank"><i
+                class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/green-power-eg/" target="_blank"><i
+                class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="text-center">
+        <small class="text-muted">© 2025 Green Power. Tutti i diritti riservati.</small>
+        <small class="text-muted d-block mt-1">Progettato e sviluppato da <strong>Hamdy Amin</strong></small>
+      </div>
+    </footer>
+  </section>
+  <!-- end footer -->
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/index.js"></script>
+</body>
+
+</html>
